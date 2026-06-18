@@ -1,0 +1,57 @@
+{
+  "name": "sf-symbol-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for querying SF Symbols from the installed SF Symbols app.",
+  "type": "module",
+  "author": "bashxu",
+  "homepage": "https://github.com/bashxu/sf-symbol-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bashxu/sf-symbol-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bashxu/sf-symbol-mcp/issues"
+  },
+  "bin": {
+    "sf-symbol-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "inspect": "node dist/cli.js inspect",
+    "build-index": "node dist/cli.js build-index",
+    "serve": "node dist/cli.js serve",
+    "test": "vitest run",
+    "pack:dry-run": "npm pack --dry-run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "mcp",
+    "sf-symbols",
+    "swiftui",
+    "uikit"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.2",
+    "commander": "^14.0.2",
+    "minisearch": "^7.2.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

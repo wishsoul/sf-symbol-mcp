@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local SF Symbols data
+SF Symbols Names
+data/generated/
+data/raw/
+*.plist
+
+# Local planning and agent files
+\# PRD：SF Symbols Local Registry MCP Server
+.codex/
+
+# npm artifacts
+*.tgz
+
+# Editor and OS files
+.DS_Store
+*.swp
+*.swo
+
+# Logs and caches
+*.log
+.cache/
+coverage/
