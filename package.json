@@ -4,13 +4,13 @@
   "description": "Local MCP server for querying SF Symbols from the installed SF Symbols app.",
   "type": "module",
   "author": "bashxu",
-  "homepage": "https://github.com/bashxu/sf-symbol-mcp#readme",
+  "homepage": "https://github.com/wishsoul/sf-symbol-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bashxu/sf-symbol-mcp.git"
+    "url": "git+https://github.com/wishsoul/sf-symbol-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/bashxu/sf-symbol-mcp/issues"
+    "url": "https://github.com/wishsoul/sf-symbol-mcp/issues"
   },
   "bin": {
     "sf-symbol-mcp": "./dist/cli.js"
