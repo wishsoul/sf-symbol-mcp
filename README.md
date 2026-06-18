@@ -1,5 +1,7 @@
 # sf-symbol-mcp
 
+Languages: English | [简体中文](README.zh-CN.md)
+
 `sf-symbol-mcp` is a local MCP server and CLI that lets coding agents query real SF Symbol names from the SF Symbols app installed on your Mac.
 
 It helps Codex, Claude Code, Cursor, and other MCP clients stop guessing `Image(systemName:)` values before generating SwiftUI or UIKit code.
