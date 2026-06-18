@@ -24,22 +24,20 @@ The CLI can also build a limited local index from a user-provided names file wit
 
 ## Quick Start
 
-The npm package has not been published yet. From this local checkout:
-
 ```bash
-npm install
-npm run build
-npm install -g .
+npm install -g sf-symbol-mcp
 sf-symbol-mcp inspect
 sf-symbol-mcp build-index
 sf-symbol-mcp search "income trend chart" --platform iOS --min-os 17.0
 sf-symbol-mcp serve
 ```
 
-After the package is published to npm, users can install it with:
+From a local checkout:
 
 ```bash
-npm install -g sf-symbol-mcp
+npm install
+npm run build
+npm install -g .
 ```
 
 By default, the generated index is stored outside the package:

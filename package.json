@@ -13,7 +13,7 @@
     "url": "https://github.com/wishsoul/sf-symbol-mcp/issues"
   },
   "bin": {
-    "sf-symbol-mcp": "./dist/cli.js"
+    "sf-symbol-mcp": "dist/cli.js"
   },
   "files": [
     "dist",
