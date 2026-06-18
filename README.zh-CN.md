@@ -24,12 +24,22 @@ CLI 也可以通过用户提供的名称文件，使用 `--names-file` 构建一
 
 ## 快速开始
 
+这个 npm 包目前尚未发布。请先从本地 checkout 安装：
+
 ```bash
-npm install -g sf-symbol-mcp
+npm install
+npm run build
+npm install -g .
 sf-symbol-mcp inspect
 sf-symbol-mcp build-index
 sf-symbol-mcp search "income trend chart" --platform iOS --min-os 17.0
 sf-symbol-mcp serve
+```
+
+包发布到 npm 后，用户可以这样安装：
+
+```bash
+npm install -g sf-symbol-mcp
 ```
 
 默认情况下，生成的索引会存储在包目录之外：
